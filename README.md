@@ -3,6 +3,9 @@
 忘年会・クリスマス会・新年会・夏祭りなどで使える、ブラウザだけで動くビンゴ大会アプリです。
 インストール不要・オフラインでも動きます。
 
+- 日本語版：https://beeptaro.github.io/party_bingo/
+- English: https://beeptaro.github.io/party_bingo/en/
+
 ## 使い方
 
 1. ページを開く（Chrome / Safari 推奨）
